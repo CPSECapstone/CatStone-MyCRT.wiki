@@ -16,7 +16,7 @@
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
 
-# Running mycrt-backend project Windows & Mac
+# Running the Project
 1. Checkout the Project https://github.com/CPSECapstone/CatStone-MyCRT
 1. Go to the mycrt-backend directory
 1. Run the command: `python main.py`
