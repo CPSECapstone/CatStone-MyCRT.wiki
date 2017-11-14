@@ -5,9 +5,10 @@
     * Windows: https://www.python.org/downloads/
     * Mac OS X: https://www.python.org/downloads/mac-osx/
 * NodeJS
-    * Install npm: `apt-get install npm`
-    * To ensure you have the latest version: `npm install -g npm@latest`
-    * Download link: https://nodejs.org/en/download/
+    * Linux:
+        * Install npm: `apt-get install npm`
+        * To ensure you have the latest version: `npm install -g npm@latest`
+    * Windows & Mac: https://nodejs.org/en/download/
 * On Windows, for both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
