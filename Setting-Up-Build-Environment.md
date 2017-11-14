@@ -23,7 +23,6 @@
 1. Checkout the Project from this url `https://github.com/CPSECapstone/CatStone-MyCRT`
 
 # Running the Project - Backend
-1. Checkout the Project https://github.com/CPSECapstone/CatStone-MyCRT
 1. Go to the mycrt-backend directory
 1. Run the command: `python main.py`
 1. Open a web browser and navigate to: `localhost:5000/test/api`
