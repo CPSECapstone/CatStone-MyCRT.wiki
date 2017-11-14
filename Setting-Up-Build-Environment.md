@@ -1,22 +1,23 @@
 # Required Installations
-* **NOTE:** If you have a Mac, ensure that you have Homebrew installed: 
-    * `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-* Python3(Version 3.2)
+NOTE: If you have a Mac, ensure that you have Homebrew installed:    
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+* **Python3 (Version 3.2)**
     * Follow installation instructions for your specific machine
     * Linux: `apt-get install python3.2`
     * Windows: https://www.python.org/downloads/
     * Mac OS X: `brew install python3`
-* NodeJS
+* **NodeJS**
     * Linux:
         * Install npm: `apt-get install npm`
         * To ensure you have the latest version: `npm install -g npm@latest`
     * Windows: https://nodejs.org/en/download/
     * Mac OS X:
         * Install npm and Node: `brew install node`
-* Flask
+* **Flask**
     * Run the following command:
 `pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
-* Boto3
+* **Boto3**
     * Run the following command: 'pip install boto3'
 * On Windows, for both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\<python directory>
