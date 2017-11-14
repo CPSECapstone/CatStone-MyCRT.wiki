@@ -5,12 +5,14 @@
 # Required Installations:
 * Python3(Version 3.2)
     * Follow installation instructions for your specific machine
+    * Linux: `apt-get install python3.2`
     * Windows: https://www.python.org/downloads/
     * Mac OS X: https://www.python.org/downloads/mac-osx/
 * NodeJS
-    * Required for the use of ‘npm’
+    * Install npm: `apt-get install npm`
+    * To ensure you have the latest version: `npm install -g npm@latest`
     * Download link: https://nodejs.org/en/download/
-* For both of these installations you will have to set up your path variable to contain the directory for each.
+* On Windows, for both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
 
