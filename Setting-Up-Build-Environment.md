@@ -17,7 +17,7 @@
 # Running mycrt-backend project Windows & Mac:
 1. Checkout the Project https://github.com/CPSECapstone/CatStone-MyCRT
 1. Run the following command:
-`'pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate'`
+`pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
 1. Go to the mycrt-backend directory
 1. Run the command: `python main.py`
 1. Open a web browser and navigate to: `localhost:5000/test/api`
