@@ -1,7 +1,3 @@
-# Continuous Integration: Travis-CI
-* Access through travis-ci.org
-* Because the project is in python there are no build scripts necessary for the project.
-
 # Required Installations:
 * Python3(Version 3.2)
     * Follow installation instructions for your specific machine
@@ -25,4 +21,6 @@
 1. Open a web browser and navigate to: `localhost:5000/test/api`
 1. The resulting page should display a json object `{'test': 'test'}`
 
-
+# Continuous Integration: Travis-CI
+* Access through travis-ci.org
+* Because the project is in python there are no build scripts necessary for the project.
