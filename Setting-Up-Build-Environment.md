@@ -9,6 +9,7 @@
     * Mac OS X: https://www.python.org/downloads/mac-osx/
 * NodeJS
     * Required for the use of ‘npm’
+    * Download link: https://nodejs.org/en/download/
 * For both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
