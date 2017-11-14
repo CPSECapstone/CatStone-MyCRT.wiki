@@ -1,5 +1,4 @@
-# Continuous Integration:
-## Travis-CI
+# Continuous Integration: Travis-CI
 * Access through travis-ci.org
 * Because the project is in python there are no build scripts necessary for the project.
 
