@@ -1,15 +1,18 @@
 # Required Installations
+* **NOTE:** If you have a Mac, ensure that you have Homebrew installed: 
+    * `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 * Python3(Version 3.2)
     * Follow installation instructions for your specific machine
     * Linux: `apt-get install python3.2`
     * Windows: https://www.python.org/downloads/
-    * Mac OS X: https://www.python.org/downloads/mac-osx/
-        * Alternatively, if you have Homebrew installed, `brew install python3`
+    * Mac OS X: `brew install python3`
 * NodeJS
     * Linux:
         * Install npm: `apt-get install npm`
         * To ensure you have the latest version: `npm install -g npm@latest`
-    * Windows & Mac: https://nodejs.org/en/download/
+    * Windows: https://nodejs.org/en/download/
+    * Mac OS X:
+        * 
 * Flask
     * Run the following command:
 `pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
