@@ -12,6 +12,8 @@
 * Flask
     * Run the following command:
 `pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
+* Boto3
+    * Run the following command: 'pip install boto3'
 * On Windows, for both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
