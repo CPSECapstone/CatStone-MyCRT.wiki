@@ -12,7 +12,7 @@
         * To ensure you have the latest version: `npm install -g npm@latest`
     * Windows: https://nodejs.org/en/download/
     * Mac OS X:
-        * 
+        * Install npm and Node: `brew install node`
 * Flask
     * Run the following command:
 `pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
