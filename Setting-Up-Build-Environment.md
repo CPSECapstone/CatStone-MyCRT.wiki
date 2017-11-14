@@ -1,4 +1,4 @@
-# Required Installations:
+# Required Installations
 * Python3(Version 3.2)
     * Follow installation instructions for your specific machine
     * Linux: `apt-get install python3.2`
@@ -16,12 +16,12 @@
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
 
-# Running mycrt-backend project Windows & Mac:
+# Running mycrt-backend project Windows & Mac
 1. Checkout the Project https://github.com/CPSECapstone/CatStone-MyCRT
 1. Go to the mycrt-backend directory
 1. Run the command: `python main.py`
 1. Open a web browser and navigate to: `localhost:5000/test/api`
 
-# Continuous Integration: Travis-CI
+# Continuous Integration - Travis-CI
 * Access through travis-ci.org
 * Because the project is in python there are no build scripts necessary for the project.
