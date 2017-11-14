@@ -5,6 +5,8 @@
 # Required Installations:
 * Python3(Version 3.2)
     * Follow installation instructions for your specific machine
+    * Windows: https://www.python.org/downloads/
+    * Mac OS X: https://www.python.org/downloads/mac-osx/
 * NodeJS
     * Required for the use of ‘npm’
 * For both of these installations you will have to set up your path variable to contain the directory for each.
