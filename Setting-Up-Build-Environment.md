@@ -19,11 +19,19 @@
     * Python: C:\Program Files\<python directory>
     * NPM: C:\Program Files\nodejs
 
-# Running the Project
+# Checking out the Project
+1. Checkout the Project from this url `https://github.com/CPSECapstone/CatStone-MyCRT`
+
+# Running the Project - Backend
 1. Checkout the Project https://github.com/CPSECapstone/CatStone-MyCRT
 1. Go to the mycrt-backend directory
 1. Run the command: `python main.py`
 1. Open a web browser and navigate to: `localhost:5000/test/api`
+
+# Running the Project - GUI
+1. Go to mycrt-gui directory
+1. Run the commmand: `npm start`
+1. A tab in a web browser will open and the GUI will be displayed.
 
 # Continuous Integration - Travis-CI
 * Access through travis-ci.org
