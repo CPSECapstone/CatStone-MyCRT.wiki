@@ -9,7 +9,7 @@
     * Required for the use of ‘npm’
 * For both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\<python directory>
-    * NPM: 
+    * NPM: C:\Program Files\nodejs
 
 # Running mycrt-backend project Windows & Mac:
 1. Checkout the Project https://github.com/CPSECapstone/CatStone-MyCRT
