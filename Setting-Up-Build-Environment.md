@@ -3,7 +3,8 @@
     * Follow installation instructions for your specific machine
     * Linux: `apt-get install python3.2`
     * Windows: https://www.python.org/downloads/
-    * Mac OS X: https://www.python.org/downloads/mac-osx/ OR `brew install python3`
+    * Mac OS X: https://www.python.org/downloads/mac-osx/
+        * Alternatively, if you have Homebrew installed, `brew install python3`
 * NodeJS
     * Linux:
         * Install npm: `apt-get install npm`
