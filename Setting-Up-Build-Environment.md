@@ -19,6 +19,9 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
 `pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
 * **Boto3**
     * Run the following command: `pip install boto3`
+* **PyTest**
+    * Run the following command:
+`pip install -U pytest`
 * On Windows, for both of these installations you will have to set up your path variable to contain the directory for each.
     * Python: C:\Program Files\\\<python directory>
     * NPM: C:\Program Files\nodejs
@@ -39,3 +42,7 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
 # Continuous Integration - Travis-CI
 * Access through travis-ci.org
 * Because the project is in python there are no build scripts necessary for the project.
+
+# To run tests
+1. Navigate to the `mycrt-backend` directory
+1. Run the command `pytest`
