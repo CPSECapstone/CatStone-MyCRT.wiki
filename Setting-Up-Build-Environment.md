@@ -19,6 +19,8 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
 `pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate`
 * **Boto3**
     * Run the following command: `pip install boto3`
+* **PyMySQL**
+    * Run the following command: `pip install pymysql`
 * **PyTest**
     * Run the following command:
 `pip install -U pytest`
