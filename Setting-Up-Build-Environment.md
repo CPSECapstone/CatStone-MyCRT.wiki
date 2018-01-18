@@ -21,6 +21,8 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
     * Run the following command: `pip install boto3`
 * **PyMySQL**
     * Run the following command: `pip install pymysql`
+* **Material-UI**
+    * Run the following command: `npm install material-ui`
 * **PyTest**
     * Run the following command:
 `pip install -U pytest`
