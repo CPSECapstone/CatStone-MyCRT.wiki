@@ -23,6 +23,11 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
     * Run the following command: `pip install pymysql`
 * **Material-UI**
     * Run the following command: `npm install material-ui`
+* **UI Testing Frameworks**
+    * Run the following commands
+    * 'npm install mocha --save-dev'
+    * 'npm install chai --save-dev'
+    * 'npm install sinon --save-dev'
 * **PyTest**
     * Run the following command:
 `pip install -U pytest`
