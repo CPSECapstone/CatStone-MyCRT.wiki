@@ -16,11 +16,7 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
         * Install npm and Node: `brew install node`
 * **Flask**
     * Run the following command:
-`pip install flask flask_restful flask_cors flask_jsonpify flask_script flask_migrate flask_sqlalchemy`
-* **Boto3**
-    * Run the following command: `pip install boto3`
-* **PyMySQL**
-    * Run the following command: `pip install pymysql`
+`pip install -r requirements.txt` or `pip3 install -r requirements.txt` if you have two different Python major versions.\
 * **Material-UI**
     * Run the following command: `npm install material-ui`
 * **UI Testing Frameworks**
