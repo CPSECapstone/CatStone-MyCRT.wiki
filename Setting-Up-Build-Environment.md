@@ -34,6 +34,17 @@ NOTE: If you have a Mac, ensure that you have Homebrew installed:
 # Checking out the Project
 1. Checkout the Project from this url `https://github.com/CPSECapstone/CatStone-MyCRT`
 
+# Setting up the Database
+1. Download and Install MySQL Community Server
+1. Login to MySQL using the command line or terminal
+1. Create a new database, with a name of your choosing
+1. Open the config.py within the mycrt-backend folder and replace the "SQLALCHEMY_DATABASE_URI" variable with your credentials
+* Example: 
+    * username: root
+    * password: pass
+    * dbName: catdb
+* Equivalent database uri = "mysql+pymysql://root:pass@localhost/catdb"
+
 # Running the Project - Backend
 1. Go to the mycrt-backend directory
 1. Run the command: `python main.py`
